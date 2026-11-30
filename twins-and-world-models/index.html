@@ -50,7 +50,8 @@
       </div>
     </section>
 
-    <section class="band band-alt">
+
+    <section class="band band-alt" id="what">
       <div class="wrap">
         <h2>What is it?</h2>
         <p class="lead">Two ideas that work well together. One copies a single real thing. The other has learned how the world works in general.</p>
@@ -80,7 +81,29 @@
       </div>
     </section>
 
-    <section class="band band-alt">
+    <section class="band" id="watch">
+      <div class="wrap">
+        <h2>Watch: Tesla’s Invisible AI Labor</h2>
+        <div class="stage lesson-video">
+          <figure>
+            <video id="labor-video" controls playsinline preload="metadata" poster="media/tesla-invisible-ai-labor-poster.jpg" width="1280" height="720">
+              <source src="media/tesla-invisible-ai-labor.mp4" type="video/mp4">
+              Sorry, your browser can’t play this video.
+            </video>
+            <figcaption>8 minutes. How Tesla uses digital twins and world models, and the hidden work needed to keep them true to the real world. Made with Gemini NotebookLM.</figcaption>
+          </figure>
+          <ol class="chapters">
+            <li><button type="button" class="tseek" data-t="83" aria-label="Jump video to 1 minute 23 seconds">1:23</button> <a href="#what">Definitions → What is it?</a></li>
+            <li><button type="button" class="tseek" data-t="161" aria-label="Jump video to 2 minutes 41 seconds">2:41</button> <a href="#benefits">Benefits → What can it bring to a company?</a></li>
+            <li><button type="button" class="tseek" data-t="247" aria-label="Jump video to 4 minutes 7 seconds">4:07</button> <a href="#costs">Hidden costs → What does it cost?</a></li>
+            <li><button type="button" class="tseek" data-t="367" aria-label="Jump video to 6 minutes 7 seconds">6:07</button> <a href="#risks">Risks → What makes it hard?</a></li>
+            <li><button type="button" class="tseek" data-t="410" aria-label="Jump video to 6 minutes 50 seconds">6:50</button> <span>Staged pilot (video only)</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-alt" id="benefits">
       <div class="wrap">
         <h2>What can it bring to a company?</h2>
         <p class="lead">Mistakes on a computer are cheap. Mistakes in a real factory or on a real road are expensive or dangerous.</p>
@@ -88,7 +111,7 @@
       </div>
     </section>
 
-    <section class="band">
+    <section class="band" id="costs">
       <div class="wrap">
         <h2>What does it cost?</h2>
         <p>Bigger twins cost much more. To picture the money, imagine a pile of $100 bills: each bill is about 0.1 mm thick.</p>
@@ -101,7 +124,7 @@
       </div>
     </section>
 
-    <section class="band band-alt">
+    <section class="band band-alt" id="risks">
       <div class="wrap">
         <h2>What makes it hard?</h2>
         <p class="lead">Companies say the biggest problem is simple: it costs too much. But money is only the start.</p>
@@ -153,6 +176,17 @@
     <p><a href="../index.html" style="color:#f3eee4"><strong>Super 5</strong></a> · MUGEPS · València</p>
   </footer>
 
+<script>
+{
+  const v = document.getElementById('labor-video');
+  document.querySelectorAll('.tseek').forEach(b => {
+    b.addEventListener('click', () => {
+      if (!v) return;
+      v.currentTime = +b.dataset.t;
+    });
+  });
+}
+</script>
 <script>
 {
 const $=s=>document.querySelector(s);
